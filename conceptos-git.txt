@@ -1,0 +1,8 @@
+Conceptos Git. semana 
+
+Repositorio: Un repositorio es una carpeta del prpyecto que comtrola Git,ahi se guardas los archivos,carpetas,ramas,entre otros.
+
+Commit: Es el punto de guardado del proyecto,porque guarda el estado de los archivos en un momento especifico,especificamente guarda los archivos que se guardaron,cuando se hicieron esos cambios,quien los hizo y con el mensaje descrptivo que deja claro el cambio excato realizado.
+
+push: Push significa empubar o subur los commits al repositorio remoto que en este caso seria Github
+

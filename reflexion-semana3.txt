@@ -1,0 +1,8 @@
+Usar herramientas como Git es importante porque ayudan a llevar un control de todo lo que se hace en un proyecto.
+Permiten guardar los cambios realizados para no perder información importante.
+También facilitan volver atrás si ocurre algún error o se elimina algo por accidente.
+Son útiles cuando varias personas trabajan juntas en el mismo proyecto.
+Cada integrante puede hacer cambios sin afectar el trabajo de los demás.
+Además, ayudan a mantener el proyecto más organizado y ordenado.
+Con plataformas como GitHub⁠ los archivos pueden guardarse en internet como respaldo.
+En general, estas herramientas hacen que el trabajo sea más seguro, práctico y fácil de manejar.
